@@ -7,3 +7,5 @@ scikit-learn
 streamlit
 joblib
 jupyter
+mysql-connector-python
+python-dotenv
